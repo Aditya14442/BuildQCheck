@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/brickRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FF121212"
+    android:gravity="center"
+    android:layout_gravity="center">
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/scrollTmtDetails"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FF121212"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:gravity="center">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvTmtTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IS 1786:2008 – High Strength Deformed Steel Bars"
+                android:textColor="#FFFFEB3B"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Steel Grades -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Steel Grades"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Specifies yield strength of TMT bars:\n\nGrade\tYield Strength (min)\nFe 415\t415 MPa\nFe 500\t500 MPa\nFe 550\t550 MPa\nFe 600\t600 MPa"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- TMT Bar Types -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TMT Bar Types"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Bars must be hot-rolled and thermomechanically treated (TMT)\n• Low carbon, high ductility, corrosion resistance (optional)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Mechanical Properties -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mechanical Properties"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Elongation (%)\n• Bend and rebend tests\n• Tensile strength ≥ 1.08 × yield strength"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Physical Appearance -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Physical Appearance"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Bars must be free of rust, oil, or any visible defects\n• Must have uniform ribs for bonding with concrete"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Chemical Composition -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chemical Composition (Typical Limits)"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Carbon ≤ 0.25%\n• Sulphur ≤ 0.055%\n• Phosphorus ≤ 0.055%\n• S+P ≤ 0.105%"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Applications -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Applications"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• RCC beams, slabs, columns, footings, etc.\n• Used as per structural design governed by IS 456"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="24dp" />
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

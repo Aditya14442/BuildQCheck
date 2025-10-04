@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/materialRefRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvReferenceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reference Standards"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFEB3B"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnConcrete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Concrete"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnSteelBars"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Steel Bars"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnBricks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bricks"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnWiring"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wiring"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+    <Button
+        android:id="@+id/btnWaterproofing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waterproofing"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnPlaster"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plaster"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnFireSafety"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fire Safety"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:backgroundTint="#FFFFFF" />
+
+</LinearLayout>

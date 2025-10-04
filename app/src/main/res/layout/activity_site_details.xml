@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <ScrollView
+        android:id="@+id/formScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#1E1E1E"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center"
+            android:gravity="center">
+
+            <!-- Inputs styled as pseudo-fields -->
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Residential Building Site"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Site name"/>
+
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A construction site for a residential building"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Description"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/materialsUsed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cement, Steel, Bricks"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Materials Used"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/siteTypeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Site Type: Residential"
+                android:textColor="#FFEB3B"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/currentWork"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Foundation work is in progress"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Current Work"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/totalBudget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5000000"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Total Budget"
+                android:layout_marginTop="8dp"/>
+
+
+            <TextView
+                android:id="@+id/spendings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3000000"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Spendings"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/startDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="01/05/2025"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Start Date (dd/MM/yyyy)"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/endDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="01/11/2025"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="End Date (dd/MM/yyyy)"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:id="@+id/qualityDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quality Details"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="End Date (dd/MM/yyyy)"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Site status with partial green color -->
+            <TextView
+                android:id="@+id/siteStatusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#00FF00"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_marginTop="8dp"
+                android:textIsSelectable="false"
+                android:textAlignment="textStart"
+                android:text="Site Status: Active" />
+
+            <Button
+                android:id="@+id/nextBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Next"
+                android:textColor="#000000"
+                android:backgroundTint="#FFD700"
+                android:layout_gravity="end"
+                android:layout_marginTop="12dp"/>
+            <Button
+                android:id="@+id/updateBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update data"
+                android:textColor="#000000"
+                android:backgroundTint="#FFD700"
+                android:layout_gravity="end"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

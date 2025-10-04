@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wiringRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FF121212"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <ScrollView
+        android:id="@+id/scrollWiringDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:gravity="center">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvWiringTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IS 732:2019 – Electrical Wiring Installations"
+                android:textColor="#FFFFEB3B"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Wiring Types -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Wiring Types Covered"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Residential, commercial, and industrial buildings\n• LV systems (up to 1000V AC or 1500V DC)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Safety Requirements -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Safety Requirements"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Use of MCBs, RCCBs, and earthing mandatory\n• Wire gauge must match load current\n• Use FR/FRLS wires as per IS 694"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Installation Rules -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Installation Rules"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Color-coded conductors:\n   Red/Yellow/Blue – Phase\n   Black – Neutral\n   Green – Earth\n• Routed in surface/concealed conduits\n• No loose wires or joints inside walls"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Load Distribution -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Load Distribution"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Max 10 points per circuit\n• Max 800W for lighting circuits\n• Max 3000W for power circuits"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Earthing & Protection -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Earthing and Protection"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Earthing electrode (pipe/plate)\n• Main earthing terminal\n• Surge protection as required"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Testing Requirements -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Testing Requirements"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Insulation resistance\n• Polarity test\n• Earth continuity\n• Electrode resistance"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Miscellaneous -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Miscellaneous"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Inspection every 5 years\n• DB circuits must be properly labeled"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="24dp" />
+
+
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/feedbackRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/feedbackTitle"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Send Feedback"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/feedbackDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="We’d love to hear your thoughts or suggestions."
+        android:textColor="#B0B0B0"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/rounded_input_with_border"
+        android:hint="Write your feedback..."
+        android:textColor="#FFFFFF"
+        android:gravity="top"
+        android:padding="16dp"
+        android:inputType="textMultiLine" />
+
+    <RatingBar
+        android:id="@+id/feedbackRating"
+        style="@style/Widget.AppCompat.RatingBar.Indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="1"
+        android:layout_marginTop="20dp"
+        android:isIndicator="false"
+        android:theme="@style/CustomRatingBar" />
+
+    <Button
+        android:id="@+id/btnSubmitFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Submit"
+        android:textColor="#000000"
+        android:backgroundTint="#FFD600"
+        android:textStyle="bold" />
+
+</LinearLayout>

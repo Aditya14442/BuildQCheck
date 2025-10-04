@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/plasterRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <ScrollView
+        android:id="@+id/scrollPlasterDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvPlasterTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IS 1661:1972 – Cement Plaster Finishes"
+                android:textColor="#FFFFEB3B"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Types of Plaster Finishes -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Types of Cement Plaster Finishes"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Single coat plaster: 6–12 mm\n• Two coat plaster: base + finish, 12–20 mm\n• Three coat plaster: for special applications"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Recommended Thickness -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Recommended Thickness"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Internal walls: 12 mm (min)\n• External walls: 15–20 mm\n• Ceiling: 6–12 mm"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Surface Preparation -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Surface Preparation"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Surface must be clean, rough &amp; wetted\n• Joints raked to at least 10 mm for bonding"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Mixing Proportions -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Mixing Proportions"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• External: 1:3 cement:sand\n• Internal: 1:4 or 1:5\n• Water-cement ratio: workable, no excess water"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Application Rules -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. Application Rules"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Strong bond required on base coat\n• Curing for minimum 7 days\n• Apply in small panels to avoid cracks"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Finish Types -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6. Finish Types"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Smooth\n• Rough cast\n• Sand faced\n• Scrapped"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Defects to Avoid -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="7. Defects to Avoid"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Cracks\n• Uneven surface\n• Weak bond\n• Hollow sound when tapped"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="24dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

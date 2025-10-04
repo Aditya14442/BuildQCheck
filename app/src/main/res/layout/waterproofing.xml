@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/waterproofingRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <ScrollView
+        android:id="@+id/scrollWaterproofingDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvWaterproofingTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IS 2645:2003 – Waterproofing Compounds"
+                android:textColor="#FFFFEB3B"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Purpose -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Purpose"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Improves water resistance of concrete/mortar\n• Reduces permeability\n• Enhances durability (foundations, basements, tanks, roofs)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Types -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Types of Waterproofing Compounds"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Powder form – blended with dry mix\n• Liquid form – mixed with gauging water"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Performance -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Performance Requirements"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Water permeability: ↓ ≥ 50%\n• Setting time deviation: ±30 mins max\n• Compressive strength ≥ 90% of control\n• Workability: must not reduce\n• Chloride content: within safe limits"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Application Areas -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Application Areas"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Roof slabs\n• Water tanks\n• Basements\n• Retaining walls\n• Bathrooms\n• External plaster"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Dosage & Mixing -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. Dosage &amp; Mixing"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Typically 1–2% by weight of cement\n• Mix thoroughly to avoid segregation"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Back Button -->
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

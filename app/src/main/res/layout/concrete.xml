@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/brickRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FF121212"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/scrollConcreteDetails"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FF121212"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:gravity="center">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvConcreteTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IS 456:2000 – Plain  Reinforced Concrete"
+                android:textColor="#FFFFEB3B"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Concrete Grades -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Concrete Grades"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• M15, M20, M25, M30, etc.\n• Minimum: M20 for RCC; M10/M15 for PCC"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Mix Design -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mix Design"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Proportioning of cement, sand, aggregate, water\n• Refer: IS 10262"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Durability -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Durability Requirements"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Min. cement content\n• Max. water‑cement ratio\n• Cover as per exposure (mild/moderate/severe)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Workmanship & Curing -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workmanship  Curing"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Best practices for mixing, placing, compacting\n• Curing: 7 days (ordinary cement), 10 days (blended cement)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Reinforcement Detailing -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" Reinforcement Detailing"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Bar spacing, anchorage, lap length, cover\n• Use TMT bars per IS 1786"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Structural Design -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Structural Design"
+                android:textColor="#FFFFEB3B"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Limit State Method (preferred)\n• Working Stress Method (deprecated)"
+                android:textColor="#FFFFFFFF"
+                android:paddingStart="8dp"
+                android:layout_marginBottom="24dp"/>
+
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

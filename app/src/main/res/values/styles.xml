@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomRatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">#FFD600</item>
+        <item name="colorControlActivated">#FFD600</item>
+        <item name="colorControlHighlight">#FFD600</item>
+    </style>
+</resources>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF121212"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Construction Quality Checker"
+            android:textColor="#FFFFEB3B"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 1. Brick Class -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. What class of bricks is being used?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/brickClassGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/brickOptionA" android:text="A) 3.5 MPa" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/brickOptionB" android:text="B) 5 MPa" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/brickOptionC" android:text="C) 7.5 MPa" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/brickOptionD" android:text="D) 10 MPa" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 2. Steel Grade -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. What grade of TMT steel bar is being used?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/steelGradeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/steelOptionA" android:text="A) Fe 415" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/steelOptionB" android:text="B) Fe 500" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/steelOptionC" android:text="C) Fe 550" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/steelOptionD" android:text="D) Fe 250" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 3. Concrete Grade -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. What grade of concrete is being used for RCC?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/concreteGradeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/concreteOptionA" android:text="A) M10" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/concreteOptionB" android:text="B) M15" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/concreteOptionC" android:text="C) M20" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/concreteOptionD" android:text="D) M25" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 4. Water Absorption -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. What is the water absorption of the bricks being used?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/waterAbsorptionGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/absorpOptionA" android:text="A) 25%" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/absorpOptionB" android:text="B) 20%" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/absorpOptionC" android:text="C) 15%" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/absorpOptionD" android:text="D) 10%" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 5. Waterproofing -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. What type of waterproofing compound is used?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/waterproofingGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/waterproofOptionA" android:text="A) No waterproofing" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/waterproofOptionB" android:text="B) Local compound, untested" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/waterproofOptionC" android:text="C) IS 2645 certified powder" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/waterproofOptionD" android:text="D) IS 2645 certified liquid" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 6. Electrical Wiring -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. What electrical wire type is used as per IS 732?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/wiringGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/wiringOptionA" android:text="A) Loose single-core without insulation" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/wiringOptionB" android:text="B) Twisted pair wires" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/wiringOptionC" android:text="C) IS 694 compliant FR wires" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/wiringOptionD" android:text="D) IS 694 compliant FRLS wires" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 7. Fire Rating -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. What is the fire resistance rating of the main stair door?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/fireRatingGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/fireOptionA" android:text="A) No fire rating" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/fireOptionB" android:text="B) 60 minutes" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/fireOptionC" android:text="C) 90 minutes" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/fireOptionD" android:text="D) 120 minutes" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 8. Plaster Thickness -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8. What cement plaster thickness is applied on external walls?"
+            android:textColor="#FFFFEB3B"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/plasterThicknessGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton android:id="@+id/plasterOptionA" android:text="A) 6 mm" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/plasterOptionB" android:text="B) 12 mm" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/plasterOptionC" android:text="C) 15 mm" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <RadioButton android:id="@+id/plasterOptionD" android:text="D) 20 mm" android:textColor="#FFFFFF"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/checkQualityButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Construction Quality"
+            android:textColor="#FF121212"
+            android:background="#FFFFEB3B"
+            android:layout_marginTop="24dp"
+            android:padding="12dp" />
+
+        <!-- Results -->
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFFFF"
+            android:textSize="16sp"
+            android:lineSpacingExtra="8dp"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>
